@@ -6,7 +6,7 @@
   <a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20work-7AA2F7?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/GitHub-prodevamit-BB9AF7?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <br /><br />
-  <sub>B.Tech CSE student · First year · India</sub>
+  <sub>B.Tech CSE student · Second year · Kolkata · India</sub>
 </div>
 
 ---
