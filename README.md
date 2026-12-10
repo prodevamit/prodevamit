@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:5A4A8A&height=220&section=header&text=Amit%20Haldar&fontSize=58&fontColor=E6E6FA&fontAlignY=38&desc=Frontend%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Full-Stack%20in%20Progress&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Amit Haldar, frontend, UI/UX and full-stack in progress" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:5A4A8A&height=220&section=header&text=Amit%20Haldar&fontSize=58&fontColor=E6E6FA&fontAlignY=38&desc=Frontend%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Full-Stack%20in%20Progress&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Amit Halder, frontend, UI/UX and full-stack in progress" />
 
 <a href="https://prodevamit.github.io/Portfolio_3/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=BB9AF7&center=true&vCenter=true&width=650&height=50&lines=Aspiring+Software+Developer;Designing+and+building+modern+interfaces;Exploring+the+MERN+stack;Learning+by+shipping+real+projects" alt="Aspiring software developer, building modern interfaces and exploring the MERN stack" />
