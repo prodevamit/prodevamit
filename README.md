@@ -1,17 +1,14 @@
 <div align="center">
-  <h1>Hi, I'm Amit Haldar</h1>
-  <p><b>Software developer in the making · Frontend · UI/UX · Full-stack exploration</b></p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=BB9AF7&center=true&vCenter=true&width=720&lines=Turning+ideas+into+thoughtful+interfaces;Learning+by+building+real+projects;Exploring+frontend+and+full-stack+development" alt="Animated introduction" />
+  <img src="./assets/blackhole.svg" width="100%" alt="Animated black hole with Amit Haldar's introduction" />
   <br />
-  <a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20work-7AA2F7?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/GitHub-prodevamit-BB9AF7?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <br /><br />
-  <sub>B.Tech CSE student · Second Year · Kolkata · India</sub>
+  <p><strong>B.Tech CSE · Second-year student · Kolkata, India</strong></p>
+  <a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a>
+  <a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/VIEW_GITHUB-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="View my GitHub profile" /></a>
 </div>
 
 ---
 
-### About
+### 01 / About
 
 I'm an aspiring software developer interested in **frontend development, full-stack engineering, and UI/UX design**. I like experimenting with technology, collaborating on practical projects, and refining the details that make digital products feel clear and intuitive.
 
@@ -19,7 +16,7 @@ I'm currently building my foundations through hands-on work and exploring how id
 
 **Right now:** contributing to frontend UI implementation on Cuddlpie, building with React, and exploring Node.js and the MERN stack.
 
-### Toolkit
+### 02 / Toolkit
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,python,js,html,css,react,vite,tailwind,nodejs&theme=dark&perline=9" alt="C, Python, JavaScript, HTML, CSS, React, Vite, Tailwind CSS, and Node.js" />
@@ -37,16 +34,34 @@ I'm currently building my foundations through hands-on work and exploring how id
   <img src="https://img.shields.io/badge/MERN-exploring-BB9AF7?style=flat-square" alt="MERN stack" />
 </p>
 
-### Selected work
+### 03 / Selected work
 
-| Project | What I'm working on |
-|---|---|
-| **Cuddlpie** | An evidence-led communication pattern analysis platform. Contributing to frontend development and UI implementation. |
-| **Personal portfolio** | A home for my projects, skills, and developer identity. [Visit the portfolio](https://prodevamit.github.io/zxmit-portfolio/). |
-| **E-commerce learning project** | A React-based project for exploring product interfaces and e-commerce flows. |
-| **Web experiments** | Small explorations in modern web development, interaction, and interface design. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 &nbsp; Cuddlpie</strong><br /><br />
+      An evidence-led communication pattern analysis platform. I'm contributing to frontend development and UI implementation.
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 &nbsp; Personal portfolio</strong><br /><br />
+      My home for projects, skills, and developer identity.<br /><br />
+      <a href="https://prodevamit.github.io/zxmit-portfolio/">Open portfolio ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 &nbsp; E-commerce learning project</strong><br /><br />
+      A React-based project for exploring product interfaces and e-commerce flows.
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 &nbsp; Web experiments</strong><br /><br />
+      Small explorations in modern web development, interaction, and interface design.<br /><br />
+      <a href="https://github.com/prodevamit?tab=repositories">Browse my repositories ↗</a>
+    </td>
+  </tr>
+</table>
 
-### GitHub at a glance
+### 04 / GitHub activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=prodevamit&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5" alt="GitHub statistics for prodevamit" />
@@ -57,7 +72,7 @@ I'm currently building my foundations through hands-on work and exploring how id
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prodevamit&theme=tokyonight" width="100%" alt="GitHub contribution activity graph and profile details for prodevamit" />
 </div>
 
-### Find me
+### 05 / Find me
 
 <div align="center">
   <a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -66,6 +81,6 @@ I'm currently building my foundations through hands-on work and exploring how id
 
 <div align="center">
   <sub>Curious by default. Building one thoughtful project at a time.</sub>
+  <br /><br />
+  <img src="./assets/aquarium.svg" width="100%" alt="Animated aquarium with colorful swimming fish" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:7AA2F7&height=120&section=footer&animation=fadeIn" width="100%" alt="Animated Tokyo Night-inspired wave footer" />
