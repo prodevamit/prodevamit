@@ -1,86 +1,139 @@
-<div align="center">
-  <img src="./assets/blackhole.svg" width="100%" alt="Animated black hole with Amit Haldar's introduction" />
-  <br />
-  <p><strong>B.Tech CSE · Second-year student · Kolkata, India</strong></p>
-  <a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a>
-  <a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/VIEW_GITHUB-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="View my GitHub profile" /></a>
-</div>
+<!--
+  Profile README for github.com/prodevamit
+  Save as README.md in the repository prodevamit/prodevamit.
 
----
-
-### 01 / About
-
-I'm an aspiring software developer interested in **frontend development, full-stack engineering, and UI/UX design**. I like experimenting with technology, collaborating on practical projects, and refining the details that make digital products feel clear and intuitive.
-
-I'm currently building my foundations through hands-on work and exploring how ideas move from a polished interface to a working product. Early in my journey, and always learning.
-
-**Right now:** contributing to frontend UI implementation on Cuddlpie, building with React, and exploring Node.js and the MERN stack.
-
-### 02 / Toolkit
+  Maintenance notes
+  - Check your name: this file says "Haldar", but your GitHub profile shows "Halder".
+  - Add repository links for Cuddlpie and the e-commerce project when you have them.
+  - Stats cards come from free third-party services. If one stops loading, replace or remove that image.
+-->
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,js,html,css,react,vite,tailwind,nodejs&theme=dark&perline=9" alt="C, Python, JavaScript, HTML, CSS, React, Vite, Tailwind CSS, and Node.js" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,npm,githubactions&theme=dark&perline=5" alt="Visual Studio Code, Git, GitHub, npm, and GitHub Actions" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:5A4A8A&height=220&section=header&text=Amit%20Haldar&fontSize=58&fontColor=E6E6FA&fontAlignY=38&desc=Frontend%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Full-Stack%20in%20Progress&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Amit Haldar, frontend, UI/UX and full-stack in progress" />
+
+<a href="https://prodevamit.github.io/zxmit-portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=BB9AF7&center=true&vCenter=true&width=650&height=50&lines=Aspiring+Software+Developer;Designing+and+building+modern+interfaces;Exploring+the+MERN+stack;Learning+by+shipping+real+projects" alt="Aspiring software developer, building modern interfaces and exploring the MERN stack" />
+</a>
+
+<br />
+
+<a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C6BB0?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
+<a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/GitHub-prodevamit-3D59A1?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
+
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-learning-7AA2F7?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Python-learning-7AA2F7?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-building-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-building-61DAFB?style=flat-square&logo=react&logoColor=111111" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-building-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-learning-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MERN-exploring-BB9AF7?style=flat-square" alt="MERN stack" />
-</p>
+<br />
 
-### 03 / Selected work
+## `01` &nbsp;About
+
+I'm a first-year **Computer Science & Engineering** student from **India**, working toward becoming a software developer who can take an idea from interface sketch to working product.
+
+My focus is the frontend: clean layouts, responsive screens and interfaces that feel considered. From there I'm moving deeper into full-stack engineering, one practical project at a time.
+
+```js
+const amit = {
+  role: "Aspiring Software Developer",
+  education: "B.Tech CSE, first year",
+  location: "India",
+  interests: ["Frontend", "Full-Stack", "UI/UX", "Digital Products"],
+  building: "Cuddlpie (frontend & UI contributor)",
+  learning: "Node.js",
+  exploring: "MERN Stack",
+  principle: "Build it, refine it, learn from it",
+};
+```
+
+## `02` &nbsp;Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=c,py,js,html,css&theme=dark" alt="C, Python, JavaScript, HTML5, CSS3" />
+
+**Frameworks & Technologies**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs&theme=dark" alt="React, Vite, Tailwind CSS, Node.js" />
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,npm,githubactions&theme=dark" alt="VS Code, Git, GitHub, npm, GitHub Actions" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/Node.js-Learning-9ECE6A?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=1A1B27" alt="Node.js: learning" />
+<img src="https://img.shields.io/badge/MERN_Stack-Exploring-7AA2F7?style=flat-square&labelColor=1A1B27" alt="MERN Stack: exploring" />
+
+</div>
+
+## `03` &nbsp;Featured Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>01 &nbsp; Cuddlpie</strong><br /><br />
-      An evidence-led communication pattern analysis platform. I'm contributing to frontend development and UI implementation.
+      <h3>🧠 Cuddlpie</h3>
+      <p>An evidence-led platform for analysing communication patterns.</p>
+      <p><b>My part:</b> contributing to frontend development and UI implementation.</p>
+      <img src="https://img.shields.io/badge/Role-Frontend_Contributor-BB9AF7?style=flat-square&labelColor=1A1B27" alt="Role: frontend contributor" />
     </td>
     <td width="50%" valign="top">
-      <strong>02 &nbsp; Personal portfolio</strong><br /><br />
-      My home for projects, skills, and developer identity.<br /><br />
-      <a href="https://prodevamit.github.io/zxmit-portfolio/">Open portfolio ↗</a>
+      <h3>🪐 Developer Portfolio</h3>
+      <p>My space on the web, presenting my projects, skills and identity as a developer.</p>
+      <p><a href="https://prodevamit.github.io/zxmit-portfolio/"><b>View live site →</b></a></p>
+      <img src="https://img.shields.io/badge/Status-Live-9ECE6A?style=flat-square&labelColor=1A1B27" alt="Status: live" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>03 &nbsp; E-commerce learning project</strong><br /><br />
-      A React-based project for exploring product interfaces and e-commerce flows.
+      <h3>🛒 E-commerce Project</h3>
+      <p>A React-based e-commerce build, created to practise how a shopping interface fits together.</p>
+      <img src="https://img.shields.io/badge/React-Learning_Project-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=1A1B27" alt="React learning project" />
     </td>
     <td width="50%" valign="top">
-      <strong>04 &nbsp; Web experiments</strong><br /><br />
-      Small explorations in modern web development, interaction, and interface design.<br /><br />
-      <a href="https://github.com/prodevamit?tab=repositories">Browse my repositories ↗</a>
+      <h3>🧪 Web Experiments</h3>
+      <p>Smaller builds where I try out ideas and sharpen the fundamentals.</p>
+      <ul>
+        <li><a href="https://github.com/prodevamit/Study-with-Focus-Flow">Study with Focus Flow</a></li>
+        <li><a href="https://github.com/prodevamit/Happy-Birthday-Wish">Birthday Wish</a>: responsive greeting site</li>
+        <li><a href="https://github.com/prodevamit/Happy-New-Year-2026">Happy New Year 2026</a></li>
+        <li><a href="https://github.com/prodevamit/Diwali-Greetings">Diwali Greetings</a></li>
+      </ul>
     </td>
   </tr>
 </table>
 
-### 04 / GitHub activity
+## `04` &nbsp;GitHub Signals
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prodevamit&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5" alt="GitHub statistics for prodevamit" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prodevamit&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=BB9AF7&text_color=C0CAF5" alt="Most-used languages on GitHub" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=prodevamit&theme=tokyonight&hide_border=true&background=0D1117&ring=BB9AF7&fire=7AA2F7&currStreakLabel=C0CAF5" alt="GitHub contribution streak for prodevamit" />
-  <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prodevamit&theme=tokyonight" width="100%" alt="GitHub contribution activity graph and profile details for prodevamit" />
+
+<img src="https://github-stats-extended.vercel.app/api?username=prodevamit&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=BB9AF7&text_color=C0CAF5&icon_color=7AA2F7" width="49%" alt="GitHub statistics for prodevamit" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=prodevamit&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=BB9AF7&text_color=C0CAF5" width="41%" alt="Most used languages of prodevamit" />
+
+<br /><br />
+
+<img src="https://streak-stats.demolab.com/?user=prodevamit&hide_border=true&background=0D1117&ring=BB9AF7&fire=7AA2F7&currStreakNum=C0CAF5&currStreakLabel=BB9AF7&sideNums=C0CAF5&sideLabels=C0CAF5&dates=737AA2&stroke=24283B" width="70%" alt="GitHub contribution streak of prodevamit" />
+
+<br /><br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prodevamit&theme=tokyonight" width="100%" alt="GitHub contribution activity graph of prodevamit" />
+
 </div>
 
-### 05 / Find me
+## `05` &nbsp;Let's Connect
 
 <div align="center">
-  <a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub" /></a>
-</div>
 
-<div align="center">
-  <sub>Curious by default. Building one thoughtful project at a time.</sub>
-  <br /><br />
-  <img src="./assets/aquarium.svg" width="100%" alt="Animated aquarium with colorful swimming fish" />
+I'm open to collaborating on projects, trading ideas and learning from other developers.
+
+<a href="https://prodevamit.github.io/zxmit-portfolio/"><b>Portfolio</b></a>
+&nbsp;•&nbsp;
+<a href="https://github.com/prodevamit"><b>GitHub</b></a>
+
+<br /><br />
+
+<i>Early in the journey. Serious about the craft.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A4A8A,50:1A1B27,100:0D1117&height=130&section=footer&animation=twinkling" width="100%" alt="" />
+
 </div>
