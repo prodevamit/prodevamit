@@ -18,7 +18,7 @@
 
 <br />
 
-<a href="https://prodevamit.github.io/zxmit-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C6BB0?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
+<a href="https://prodevamit.github.io/Portfolio_3/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C6BB0?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
 <a href="https://github.com/prodevamit"><img src="https://img.shields.io/badge/GitHub-prodevamit-3D59A1?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
 
 </div>
