@@ -12,7 +12,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:5A4A8A&height=220&section=header&text=Amit%20Haldar&fontSize=58&fontColor=E6E6FA&fontAlignY=38&desc=Frontend%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Full-Stack%20in%20Progress&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Amit Haldar, frontend, UI/UX and full-stack in progress" />
 
-<a href="https://prodevamit.github.io/zxmit-portfolio/">
+<a href="https://prodevamit.github.io/Portfolio_3/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=BB9AF7&center=true&vCenter=true&width=650&height=50&lines=Aspiring+Software+Developer;Designing+and+building+modern+interfaces;Exploring+the+MERN+stack;Learning+by+shipping+real+projects" alt="Aspiring software developer, building modern interfaces and exploring the MERN stack" />
 </a>
 
@@ -80,7 +80,7 @@ const amit = {
     <td width="50%" valign="top">
       <h3>🪐 Developer Portfolio</h3>
       <p>My space on the web, presenting my projects, skills and identity as a developer.</p>
-      <p><a href="https://prodevamit.github.io/zxmit-portfolio/"><b>View live site →</b></a></p>
+      <p><a href="https://prodevamit.github.io/Portfolio_3/"><b>View live site →</b></a></p>
       <img src="https://img.shields.io/badge/Status-Live-9ECE6A?style=flat-square&labelColor=1A1B27" alt="Status: live" />
     </td>
   </tr>
@@ -126,7 +126,7 @@ const amit = {
 
 I'm open to collaborating on projects, trading ideas and learning from other developers.
 
-<a href="https://prodevamit.github.io/zxmit-portfolio/"><b>Portfolio</b></a>
+<a href="https://prodevamit.github.io/Portfolio_3/"><b>Portfolio</b></a>
 &nbsp;•&nbsp;
 <a href="https://github.com/prodevamit"><b>GitHub</b></a>
 
