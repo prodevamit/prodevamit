@@ -66,7 +66,7 @@ I'm **Amit**, a B.Tech Computer Science and Engineering student who enjoys turni
 <a href="https://github.com/prodevamit"><img src="./assets/btn-github.svg" width="160" alt="GitHub"></a>
 <!-- Replace YOUR-LINKEDIN-USERNAME -->
 <a href="https://www.linkedin.com/in/amit-halder-2102006-/"><img src="./assets/btn-linkedin.svg" width="160" alt="LinkedIn"></a>
-<a href="https://prodevamit.github.io/portfolio/"><img src="./assets/btn-portfolio.svg" width="160" alt="Portfolio"></a>
+<a href="https://prodevamit.github.io/Portfolio_3/"><img src="./assets/btn-portfolio.svg" width="160" alt="Portfolio"></a>
 <!-- Replace YOUR-EMAIL-ADDRESS -->
 <a href="mailto:amitunofficial2006@gmail.com"><img src="./assets/btn-email.svg" width="160" alt="Email"></a>
 
