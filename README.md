@@ -1,1 +1,77 @@
-<p align="center"><img src="./assets/header.svg" width="100%" align="top" alt="Amit Halder, Software Developer, Frontend Developer, Creative Builder"><a href="https://prodevamit.github.io/Portfolio_3/"><img src="./assets/portfolio-a.svg" width="50%" align="top" alt="Portfolio"></a><a href="https://github.com/prodevamit"><img src="./assets/github-a.svg" width="50%" align="top" alt="GitHub"></a><img src="./assets/about.svg" width="100%" align="top" alt="About me: first-year B.Tech CSE student focused on frontend development, learning Node.js and MERN"><img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack: C, Python, JavaScript, HTML5, CSS3, React, Vite, Tailwind CSS, Node.js, MERN, VS Code, Git, GitHub, npm, GitHub Actions"><img src="./assets/work-title.svg" width="100%" align="top" alt="Featured Work"><img src="./assets/cuddlpie.svg" width="50%" align="top" alt="Cuddlpie: communication pattern analysis platform; I did frontend and UI"><a href="https://prodevamit.github.io/Portfolio_3/"><img src="./assets/portfolio.svg" width="50%" align="top" alt="Personal Portfolio"></a><img src="./assets/shop.svg" width="50%" align="top" alt="E-commerce project built with React"><a href="https://github.com/prodevamit/Study-with-Focus-Flow"><img src="./assets/focus.svg" width="50%" align="top" alt="Study with Focus Flow"></a><a href="https://github.com/prodevamit/Happy-Birthday-Wish"><img src="./assets/birthday.svg" width="50%" align="top" alt="Happy Birthday Wish"></a><a href="https://github.com/prodevamit/Happy-New-Year-2026"><img src="./assets/newyear.svg" width="50%" align="top" alt="Happy New Year 2026"></a><a href="https://github.com/prodevamit/Diwali-Greetings"><img src="./assets/diwali.svg" width="50%" align="top" alt="Diwali Greetings"></a><a href="https://github.com/prodevamit?tab=repositories"><img src="./assets/repos.svg" width="50%" align="top" alt="All repositories"></a><img src="./assets/stats.svg" width="100%" align="top" alt="GitHub statistics and most used languages"><img src="./assets/streak.svg" width="100%" align="top" alt="Contribution streak"><img src="./assets/graph.svg" width="100%" align="top" alt="Activity graph"><img src="./assets/summary.svg" width="100%" align="top" alt="Profile summary"><img src="./assets/garden.svg" width="100%" align="top" alt="My Contribution Garden"><img src="./assets/connect.svg" width="100%" align="top" alt="Let's Connect"><a href="https://github.com/prodevamit"><img src="./assets/github-b.svg" width="50%" align="top" alt="GitHub"></a><a href="https://prodevamit.github.io/Portfolio_3/"><img src="./assets/portfolio-b.svg" width="50%" align="top" alt="Portfolio"></a><img src="./assets/footer.svg" width="100%" align="top" alt="Like Sakura blossoms, keep growing, keep creating, and leave something beautiful behind."></p>
+<div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Amit Halder. Exploring, Building and Creating Through Code. An animated purple black hole.">
+</picture>
+
+</div>
+
+<br>
+
+### About Me
+
+I'm **Amit**, a B.Tech Computer Science and Engineering student who enjoys turning ideas into things you can open in a browser.
+
+- Frontend development enthusiast, now learning full-stack development
+- Interested in building modern web applications
+- Always experimenting with new technologies through small projects
+- Working steadily on my programming and engineering skills
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### GitHub Statistics
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/prodevamit/prodevamit/output/stats.svg" width="400" alt="GitHub stats">
+<img src="https://raw.githubusercontent.com/prodevamit/prodevamit/output/streak.svg" width="400" alt="GitHub contribution streak">
+<img src="https://raw.githubusercontent.com/prodevamit/prodevamit/output/languages.svg" width="400" alt="Most used languages">
+<img src="https://raw.githubusercontent.com/prodevamit/prodevamit/output/trophies.svg" width="400" alt="GitHub trophies">
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### Tech Stack
+
+<div align="center">
+
+<img src="./assets/stack-languages.svg" width="400" alt="Languages: C, Python, JavaScript, HTML, CSS">
+<img src="./assets/stack-frontend.svg" width="400" alt="Frontend: React, Vite, Tailwind CSS">
+<img src="./assets/stack-tools.svg" width="400" alt="Tools: VS Code, Git, GitHub, npm">
+<img src="./assets/stack-learning.svg" width="400" alt="Currently learning the MERN stack: TypeScript, Node.js, Express.js, MongoDB, React">
+
+<br>
+<sub>Solid borders: what I work with. Dashed border: what I'm currently learning.</sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/prodevamit/prodevamit/output/github-snake.svg" width="100%" alt="A purple snake eating my GitHub contribution graph">
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/prodevamit"><img src="./assets/btn-github.svg" width="160" alt="GitHub"></a>
+<!-- Replace YOUR-LINKEDIN-USERNAME -->
+<a href="https://www.linkedin.com/in/amit-halder-2102006-/"><img src="./assets/btn-linkedin.svg" width="160" alt="LinkedIn"></a>
+<a href="https://prodevamit.github.io/portfolio/"><img src="./assets/btn-portfolio.svg" width="160" alt="Portfolio"></a>
+<!-- Replace YOUR-EMAIL-ADDRESS -->
+<a href="mailto:amitunofficial2006@gmail.com"><img src="./assets/btn-email.svg" width="160" alt="Email"></a>
+
+<br><br>
+
+<img src="./assets/footer.svg" width="100%" alt="Lost in curiosity. Found in creation.">
+
+</div>
